@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 import bajji from "@/assets/photos/bajji.jpg";
 import benneDosa from "@/assets/photos/benne-dosa.jpg";
 import chaat from "@/assets/photos/chaat.jpg";
-import chandragiri from "@/assets/photos/chandragiri.jpg";
+import chittoorStation from "@/assets/photos/chittoor-station.jpg";
 import coffee from "@/assets/photos/coffee.jpg";
 import dosa from "@/assets/photos/dosa.jpg";
 import fineDining from "@/assets/photos/fine-dining.jpg";
@@ -248,14 +248,14 @@ export const photos = {
     source:
       "https://commons.wikimedia.org/wiki/File:KALAMKARI_HAND_PAINTED_CLOTH_SRIKALAHASTI_AP_-_panoramio.jpg",
   },
-  chandragiri: {
-    src: chandragiri,
-    alt: "The Raja Mahal palace at Chandragiri Fort glowing in evening light",
-    usedFor: "Chittoor heritage band",
-    title: "Chandragiri Fort - Raja Mahal (2)",
-    author: "SnapMeUp",
+  chittoorStation: {
+    src: chittoorStation,
+    alt: "Chittoor railway station building with its CHITTOOR name board on the roof",
+    usedFor: "Visit postcard (cropped)",
+    title: "Cto railway station",
+    author: "Moulalisaheb.g",
     license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    source: "https://commons.wikimedia.org/wiki/File:Chandragiri_Fort_-_Raja_Mahal_(2).jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Cto_railway_station.jpg",
   },
 } satisfies Record<string, Photo>;

@@ -29,20 +29,20 @@ export default function Visit() {
             <article className="flex max-h-full flex-col overflow-hidden rounded-md bg-paper shadow-[0_30px_60px_-30px_rgba(37,32,27,0.5)] sm:grid sm:grid-cols-2 lg:-rotate-1">
               <div className="relative h-56 shrink-0 sm:h-auto sm:min-h-64">
                 <Image
-                  src={photos.chandragiri.src}
-                  alt={photos.chandragiri.alt}
+                  src={photos.chittoorStation.src}
+                  alt={photos.chittoorStation.alt}
                   fill
                   placeholder="blur"
                   sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover"
+                  className="object-cover object-left"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-teal-ink/85 via-teal-ink/20 to-transparent" aria-hidden />
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
-                  <p className="font-hand text-base text-paper sm:text-xl">Greetings from</p>
+                  <p className="font-hand text-base text-paper sm:text-xl">Next stop:</p>
                   <p className="font-display text-4xl font-semibold leading-none text-turmeric [text-shadow:3px_3px_0_var(--color-kumkum)] sm:text-5xl">
                     Chittoor
                   </p>
-                  <p className="mt-1 hidden text-xs text-paper/70 sm:block">Chandragiri Fort, near Tirupati</p>
+                  <p className="mt-1 hidden text-xs text-paper/70 sm:block">Chittoor Railway Station</p>
                 </div>
               </div>
 
