@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 import bajji from "@/assets/photos/bajji.jpg";
 import benneDosa from "@/assets/photos/benne-dosa.jpg";
 import chaat from "@/assets/photos/chaat.jpg";
-import chandragiri from "@/assets/photos/chandragiri.jpg";
+import chittoorStation from "@/assets/photos/chittoor-station.webp";
 import coffee from "@/assets/photos/coffee.jpg";
 import dosa from "@/assets/photos/dosa.jpg";
 import fineDining from "@/assets/photos/fine-dining.jpg";
@@ -29,11 +29,12 @@ type Photo = {
   title: string;
   author: string;
   license: string;
-  licenseUrl: string;
+  licenseUrl?: string;
   source: string;
 };
 
-// Stock photos from Pexels and Wikimedia Commons under the licences listed, resized for the web.
+// Stock photos from Pexels and Wikimedia Commons under the licences listed, resized for the web,
+// plus one (chittoorStation) used with the photographer's permission.
 // They stand in for the client's own photography. Credits are published on /photo-credits.
 export const photos = {
   idli: {
@@ -248,14 +249,14 @@ export const photos = {
     source:
       "https://commons.wikimedia.org/wiki/File:KALAMKARI_HAND_PAINTED_CLOTH_SRIKALAHASTI_AP_-_panoramio.jpg",
   },
-  chandragiri: {
-    src: chandragiri,
-    alt: "The Raja Mahal palace at Chandragiri Fort glowing in evening light",
-    usedFor: "Chittoor heritage band",
-    title: "Chandragiri Fort - Raja Mahal (2)",
-    author: "SnapMeUp",
-    license: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    source: "https://commons.wikimedia.org/wiki/File:Chandragiri_Fort_-_Raja_Mahal_(2).jpg",
+  chittoorStation: {
+    src: chittoorStation,
+    alt: "The yellow CHITTOOR name board at Chittoor railway station, reflected in a rain puddle",
+    usedFor: "Visit postcard",
+    title: "Chittoor railway station",
+    author: "@rankadiwana",
+    // Not a free licence: the photographer gave permission to use it on this site.
+    license: "Used with the photographer's permission",
+    source: "https://www.instagram.com/rankadiwana/",
   },
 } satisfies Record<string, Photo>;

@@ -10,20 +10,28 @@ export const metadata: Metadata = {
 
 export default function PhotoCredits() {
   return (
-    <LegalPage title="Photo Credits" updated="26 October 2026">
+    <LegalPage title="Photo Credits" updated="4 December 2026">
       <p>
         The photographs on this website come from Pexels and Wikimedia Commons and are used under the free
-        licences listed below. They have been resized for the web. They are for representation only and do not
-        show our own dishes or premises.
+        licences listed below, except our Chittoor station photo, which is used with the photographer&apos;s
+        permission. They have been resized for the web. They are for representation only and do not show our own
+        dishes or premises.
       </p>
       <ul>
         {Object.values(photos).map((p) => (
           <li key={p.source}>
             <strong>{p.usedFor}:</strong> &quot;<a href={p.source} target="_blank" rel="noopener noreferrer">{p.title}</a>&quot; by{" "}
-            {p.author}, licensed under{" "}
-            <a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">
-              {p.license}
-            </a>
+            {p.author},{" "}
+            {"licenseUrl" in p ? (
+              <>
+                licensed under{" "}
+                <a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">
+                  {p.license}
+                </a>
+              </>
+            ) : (
+              p.license.toLowerCase()
+            )}
             .
           </li>
         ))}
