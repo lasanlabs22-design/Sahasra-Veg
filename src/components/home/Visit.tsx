@@ -34,7 +34,7 @@ export default function Visit() {
                   fill
                   placeholder="blur"
                   sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover object-left"
+                  className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-teal-ink/85 via-teal-ink/20 to-transparent" aria-hidden />
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">

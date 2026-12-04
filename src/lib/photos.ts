@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 import bajji from "@/assets/photos/bajji.jpg";
 import benneDosa from "@/assets/photos/benne-dosa.jpg";
 import chaat from "@/assets/photos/chaat.jpg";
-import chittoorStation from "@/assets/photos/chittoor-station.jpg";
+import chittoorStation from "@/assets/photos/chittoor-station.webp";
 import coffee from "@/assets/photos/coffee.jpg";
 import dosa from "@/assets/photos/dosa.jpg";
 import fineDining from "@/assets/photos/fine-dining.jpg";
@@ -29,11 +29,12 @@ type Photo = {
   title: string;
   author: string;
   license: string;
-  licenseUrl: string;
+  licenseUrl?: string;
   source: string;
 };
 
-// Stock photos from Pexels and Wikimedia Commons under the licences listed, resized for the web.
+// Stock photos from Pexels and Wikimedia Commons under the licences listed, resized for the web,
+// plus one (chittoorStation) used with the photographer's permission.
 // They stand in for the client's own photography. Credits are published on /photo-credits.
 export const photos = {
   idli: {
@@ -250,12 +251,12 @@ export const photos = {
   },
   chittoorStation: {
     src: chittoorStation,
-    alt: "Chittoor railway station building with its CHITTOOR name board on the roof",
-    usedFor: "Visit postcard (cropped)",
-    title: "Cto railway station",
-    author: "Moulalisaheb.g",
-    license: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    source: "https://commons.wikimedia.org/wiki/File:Cto_railway_station.jpg",
+    alt: "The yellow CHITTOOR name board at Chittoor railway station, reflected in a rain puddle",
+    usedFor: "Visit postcard",
+    title: "Chittoor railway station",
+    author: "@rankadiwana",
+    // Not a free licence: the photographer gave permission to use it on this site.
+    license: "Used with the photographer's permission",
+    source: "https://www.instagram.com/rankadiwana/",
   },
 } satisfies Record<string, Photo>;
